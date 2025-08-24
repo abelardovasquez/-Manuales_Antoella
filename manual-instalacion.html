@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Instalación - Panadería Antonella</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="download-manager.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <div class="brand-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <span class="brand-text">Antonella</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="manual-usuario.html" class="nav-link">Usuario</a>
+                    <a href="manual-tecnico.html" class="nav-link">Técnico</a>
+                    <a href="manual-instalacion.html" class="nav-link active">Instalación</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="manual-hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+            <div class="hero-glow"></div>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <div class="manual-hero-badge" data-aos="fade-down" data-aos-delay="200">
+                        <i class="fas fa-rocket"></i>
+                        <span>Manual de Instalación</span>
+                    </div>
+                    <h1 class="manual-hero-title" data-aos="fade-up" data-aos-delay="400">
+                        Guía de Instalación Rápida
+                    </h1>
+                    <p class="manual-hero-subtitle" data-aos="fade-up" data-aos-delay="600">
+                        Instrucciones paso a paso para instalar y configurar el sistema Antonella en minutos
+                    </p>
+                    <div class="manual-hero-stats" data-aos="fade-up" data-aos-delay="800">
+                        <div class="stat-item">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Pasos</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Minutos</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Funcional</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <section class="toc-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="toc-sidebar" data-aos="fade-right">
+                        <h3 class="toc-title">Guía de Instalación</h3>
+                        <nav class="toc-nav">
+                            <ul class="toc-list">
+                                <li><a href="#requisitos" class="toc-link active">1. Requisitos Previos</a></li>
+                                <li><a href="#flutter" class="toc-link">2. Instalación de Flutter</a></li>
+                                <li><a href="#firebase" class="toc-link">3. Configuración de Firebase</a></li>
+                                <li><a href="#dependencias" class="toc-link">4. Instalación de Dependencias</a></li>
+                                <li><a href="#configuracion" class="toc-link">5. Configuración del Proyecto</a></li>
+                                <li><a href="#despliegue" class="toc-link">6. Despliegue</a></li>
+                                <li><a href="#testing" class="toc-link">7. Testing y Verificación</a></li>
+                                <li><a href="#mantenimiento" class="toc-link">8. Mantenimiento</a></li>
+                                <li><a href="#troubleshooting" class="toc-link">9. Solución de Problemas</a></li>
+                                <li><a href="#checklist" class="toc-link">10. Checklist Completo</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="manual-content">
+                        <!-- Requisitos Previos -->
+                        <section id="requisitos" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">1. REQUISITOS PREVIOS</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-clipboard-check"></i>
+                                    <span>Sistema Operativo & Software</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <p class="lead">Guía completa de instalación y configuración que incluye requisitos previos, especificaciones del sistema y software requerido.</p>
+                                
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-info-circle"></i>
+                                    </div>
+                                    <div class="info-content">
+                                        <h4>Requisitos del Sistema</h4>
+                                        <p>Antes de comenzar la instalación, asegúrate de que tu sistema cumpla con los requisitos mínimos especificados.</p>
+                                    </div>
+                                </div>
+
+                                <h3>Especificaciones del Sistema</h3>
+                                <div class="requirements-grid">
+                                    <div class="requirement-card">
+                                        <div class="requirement-icon">
+                                            <i class="fas fa-desktop"></i>
+                                        </div>
+                                        <h4>Windows</h4>
+                                        <div class="requirement-details">
+                                            <div class="req-item">
+                                                <span class="req-label">Sistema Operativo:</span>
+                                                <span class="req-value">Windows 10 (64-bit) o superior</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">RAM:</span>
+                                                <span class="req-value">8 GB mínimo, 16 GB recomendado</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Almacenamiento:</span>
+                                                <span class="req-value">10 GB espacio libre</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Procesador:</span>
+                                                <span class="req-value">Intel i5 o AMD equivalente</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="requirement-card">
+                                        <div class="requirement-icon">
+                                            <i class="fab fa-apple"></i>
+                                        </div>
+                                        <h4>macOS</h4>
+                                        <div class="requirement-details">
+                                            <div class="req-item">
+                                                <span class="req-label">Sistema Operativo:</span>
+                                                <span class="req-value">macOS 10.15 (Catalina) o superior</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">RAM:</span>
+                                                <span class="req-value">8 GB mínimo, 16 GB recomendado</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Almacenamiento:</span>
+                                                <span class="req-value">10 GB espacio libre</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Procesador:</span>
+                                                <span class="req-value">Intel o Apple Silicon</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="requirement-card">
+                                        <div class="requirement-icon">
+                                            <i class="fab fa-linux"></i>
+                                        </div>
+                                        <h4>Linux</h4>
+                                        <div class="requirement-details">
+                                            <div class="req-item">
+                                                <span class="req-label">Sistema Operativo:</span>
+                                                <span class="req-value">Ubuntu 20.04 LTS o superior</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">RAM:</span>
+                                                <span class="req-value">8 GB mínimo, 16 GB recomendado</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Almacenamiento:</span>
+                                                <span class="req-value">10 GB espacio libre</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Procesador:</span>
+                                                <span class="req-value">x86_64 compatible</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Software Requerido</h3>
+                                <div class="specs-container">
+                                    <div class="specs-section">
+                                        <h4><i class="fas fa-download"></i> Herramientas de Desarrollo</h4>
+                                        <div class="specs-table">
+                                            <div class="spec-row">
+                                                <span class="spec-label">Git:</span>
+                                                <span class="spec-value">2.30.0 o superior</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Curl:</span>
+                                                <span class="spec-value">7.68.0 o superior</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Unzip:</span>
+                                                <span class="spec-value">6.0 o superior</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Xcode (macOS):</span>
+                                                <span class="spec-value">12.0 o superior</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="specs-section">
+                                        <h4><i class="fas fa-mobile-alt"></i> SDKs de Desarrollo</h4>
+                                        <div class="specs-table">
+                                            <div class="spec-row">
+                                                <span class="spec-label">Android SDK:</span>
+                                                <span class="spec-value">API Level 21+</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">iOS SDK:</span>
+                                                <span class="spec-value">12.0+ (macOS)</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Chrome:</span>
+                                                <span class="spec-value">Para desarrollo web</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tip-card">
+                                    <div class="tip-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="tip-content">
+                                        <h4>Verificación de Requisitos</h4>
+                                        <p>Ejecuta los comandos de verificación en la siguiente sección para asegurarte de que tu sistema cumple con todos los requisitos antes de continuar.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                                    
+                                    <div class="requirement-card">
+                                        <div class="requirement-icon">
+                                            <i class="fas fa-globe"></i>
+                                        </div>
+                                        <h4>Red</h4>
+                                        <div class="requirement-details">
+                                            <div class="req-item">
+                                                <span class="req-label">Puertos:</span>
+                                                <span class="req-value">80, 443, 3000, 5432, 6379</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">DNS:</span>
+                                                <span class="req-value">Configurado</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">SSL:</span>
+                                                <span class="req-value">Certificado válido</span>
+                                            </div>
+                                            <div class="req-item">
+                                                <span class="req-label">Firewall:</span>
+                                                <span class="req-value">Configurado</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="verification-tool">
+                                    <h3>Verificador de Requisitos</h3>
+                                    <p>Ejecuta este script para verificar automáticamente si tu sistema cumple con todos los requisitos:</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>Script de Verificación</span>
+                                            <button class="copy-btn" onclick="copyCode(this)">
+                                                <i class="fas fa-copy"></i>
+                                            </button>
+                                        </div>
+                                        <pre><code>#!/bin/bash
+echo "=== Verificador de Requisitos Antonella ==="
+
+# Verificar sistema operativo
+echo "Sistema Operativo:"
+lsb_release -a | grep "Description"
+
+# Verificar CPU
+echo -e "\nCPU:"
+nproc
+lscpu | grep "Model name"
+
+# Verificar RAM
+echo -e "\nRAM:"
+free -h
+
+# Verificar almacenamiento
+echo -e "\nAlmacenamiento:"
+df -h /
+
+# Verificar Node.js
+echo -e "\nNode.js:"
+node --version
+
+# Verificar PostgreSQL
+echo -e "\nPostgreSQL:"
+psql --version
+
+# Verificar Redis
+echo -e "\nRedis:"
+redis-server --version
+
+# Verificar Nginx
+echo -e "\nNginx:"
+nginx -v
+
+echo -e "\n=== Verificación Completada ==="</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Descarga del Software -->
+                        <section id="descarga" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">2. Descarga del Software</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-download"></i>
+                                    <span>Descarga</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Opciones de Descarga</h3>
+                                
+                                <div class="download-options">
+                                    <div class="download-card">
+                                        <div class="download-icon">
+                                            <i class="fab fa-github"></i>
+                                        </div>
+                                        <h4>GitHub (Recomendado)</h4>
+                                        <p>Descarga desde el repositorio oficial para obtener la versión más reciente y acceso a actualizaciones.</p>
+                                        <div class="download-commands">
+                                            <div class="code-block">
+                                                <pre><code># Clonar el repositorio
+git clone https://github.com/antonella/panaderia-system.git
+
+# Navegar al directorio
+cd panaderia-system
+
+# Verificar la versión
+git tag --list</code></pre>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-primary download-btn" data-download="manual-instalacion">
+                                            <i class="fab fa-github"></i>
+                                            Descargar desde GitHub
+                                        </button>
+                                    </div>
+                                    
+                                    <div class="download-card">
+                                        <div class="download-icon">
+                                            <i class="fas fa-file-archive"></i>
+                                        </div>
+                                        <h4>Archivo ZIP</h4>
+                                        <p>Descarga directa del archivo comprimido para instalación offline.</p>
+                                        <div class="download-info">
+                                            <div class="info-item">
+                                                <span class="info-label">Tamaño:</span>
+                                                <span class="info-value">~50 MB</span>
+                                            </div>
+                                            <div class="info-item">
+                                                <span class="info-label">Versión:</span>
+                                                <span class="info-value">v2.1.0</span>
+                                            </div>
+                                            <div class="info-item">
+                                                <span class="info-label">Fecha:</span>
+                                                <span class="info-value">15/01/2024</span>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-outline download-btn" data-download="manual-instalacion">
+                                            <i class="fas fa-download"></i>
+                                            Descargar ZIP
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="verification-steps">
+                                    <h3>Verificación de Integridad</h3>
+                                    <p>Después de la descarga, verifica la integridad del archivo:</p>
+                                    <div class="code-block">
+                                        <pre><code># Verificar checksum (si descargaste el ZIP)
+echo "verificar_este_checksum" | sha256sum -c
+
+# Verificar estructura del proyecto
+ls -la panaderia-system/
+
+# Verificar archivos esenciales
+ls -la panaderia-system/package.json
+ls -la panaderia-system/README.md</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Proceso de Instalación -->
+                        <section id="instalacion" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">3. Proceso de Instalación</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Instalación</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Instalación Paso a Paso</h3>
+                                
+                                <div class="installation-steps">
+                                    <div class="step-card">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>Preparar el Sistema</h4>
+                                            <p>Actualizar el sistema y instalar dependencias básicas:</p>
+                                            <div class="code-block">
+                                                <pre><code># Actualizar sistema
+sudo apt update && sudo apt upgrade -y
+
+# Instalar dependencias básicas
+sudo apt install -y curl wget git build-essential
+
+# Instalar Node.js
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# Verificar instalación
+node --version
+npm --version</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step-card">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>Instalar PostgreSQL</h4>
+                                            <p>Configurar la base de datos principal:</p>
+                                            <div class="code-block">
+                                                <pre><code># Instalar PostgreSQL
+sudo apt install -y postgresql postgresql-contrib
+
+# Iniciar servicio
+sudo systemctl start postgresql
+sudo systemctl enable postgresql
+
+# Configurar usuario
+sudo -u postgres createuser --interactive
+sudo -u postgres createdb antonella
+
+# Configurar contraseña
+sudo -u postgres psql -c "ALTER USER tu_usuario PASSWORD 'tu_contraseña';"</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step-card">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>Instalar Redis</h4>
+                                            <p>Configurar el sistema de cache:</p>
+                                            <div class="code-block">
+                                                <pre><code># Instalar Redis
+sudo apt install -y redis-server
+
+# Iniciar servicio
+sudo systemctl start redis-server
+sudo systemctl enable redis-server
+
+# Verificar instalación
+redis-cli ping</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step-card">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>Instalar Nginx</h4>
+                                            <p>Configurar el servidor web:</p>
+                                            <div class="code-block">
+                                                <pre><code># Instalar Nginx
+sudo apt install -y nginx
+
+# Iniciar servicio
+sudo systemctl start nginx
+sudo systemctl enable nginx
+
+# Verificar instalación
+nginx -v</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step-card">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>Instalar Antonella</h4>
+                                            <p>Instalar y configurar la aplicación:</p>
+                                            <div class="code-block">
+                                                <pre><code># Navegar al directorio del proyecto
+cd panaderia-system
+
+# Instalar dependencias
+npm install
+
+# Crear archivo de configuración
+cp .env.example .env
+
+# Editar configuración
+nano .env
+
+# Ejecutar migraciones
+npm run migrate
+
+# Iniciar aplicación
+npm start</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="installation-tips">
+                                    <h3>Consejos de Instalación</h3>
+                                    <div class="tips-grid">
+                                        <div class="tip-item">
+                                            <i class="fas fa-lightbulb"></i>
+                                            <h4>Backup</h4>
+                                            <p>Realiza un backup completo del sistema antes de la instalación</p>
+                                        </div>
+                                        <div class="tip-item">
+                                            <i class="fas fa-clock"></i>
+                                            <h4>Tiempo</h4>
+                                            <p>La instalación completa toma aproximadamente 15-20 minutos</p>
+                                        </div>
+                                        <div class="tip-item">
+                                            <i class="fas fa-shield-alt"></i>
+                                            <h4>Seguridad</h4>
+                                            <p>Cambia todas las contraseñas por defecto después de la instalación</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Configuración Inicial -->
+                        <section id="configuracion" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">4. Configuración Inicial</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-sliders-h"></i>
+                                    <span>Configuración</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Archivo de Configuración</h3>
+                                
+                                <div class="config-file">
+                                    <h4>Configuración del Archivo .env</h4>
+                                    <div class="code-block">
+                                        <pre><code># Configuración de la aplicación
+NODE_ENV=production
+PORT=3000
+
+# Configuración de la base de datos
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=antonella
+DB_USER=tu_usuario
+DB_PASSWORD=tu_contraseña
+
+# Configuración de Redis
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# Configuración JWT
+JWT_SECRET=tu_jwt_secret_muy_seguro
+JWT_EXPIRES_IN=24h
+
+# Configuración de email
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=tu_email@gmail.com
+SMTP_PASS=tu_password_de_aplicacion
+
+# Configuración de la aplicación
+APP_NAME=Antonella Panadería
+APP_URL=https://tu-dominio.com
+ADMIN_EMAIL=admin@tu-panaderia.com
+
+# Configuración de archivos
+UPLOAD_PATH=/var/www/antonella/uploads
+MAX_FILE_SIZE=10485760</code></pre>
+                                    </div>
+                                </div>
+
+                                <h3>Configuración de Nginx</h3>
+                                <div class="nginx-config">
+                                    <h4>Archivo de Configuración Nginx</h4>
+                                    <div class="code-block">
+                                        <pre><code>server {
+    listen 80;
+    server_name tu-dominio.com www.tu-dominio.com;
+    
+    # Redireccionar a HTTPS
+    return 301 https://$server_name$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name tu-dominio.com www.tu-dominio.com;
+    
+    # Certificado SSL
+    ssl_certificate /etc/letsencrypt/live/tu-dominio.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/tu-dominio.com/privkey.pem;
+    
+    # Configuración SSL
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers ECDHE-RSA-AES256-GCM-SHA512:DHE-RSA-AES256-GCM-SHA512;
+    ssl_prefer_server_ciphers off;
+    
+    # Proxy a la aplicación
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+    
+    # Archivos estáticos
+    location /static/ {
+        alias /var/www/antonella/public/;
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+
+                                <h3>Configuración de Firewall</h3>
+                                <div class="firewall-config">
+                                    <div class="code-block">
+                                        <pre><code># Configurar UFW
+sudo ufw allow ssh
+sudo ufw allow 'Nginx Full'
+sudo ufw allow 3000
+sudo ufw enable
+
+# Verificar estado
+sudo ufw status</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="ssl-setup">
+                                    <h3>Configuración SSL con Let's Encrypt</h3>
+                                    <div class="code-block">
+                                        <pre><code># Instalar Certbot
+sudo apt install -y certbot python3-certbot-nginx
+
+# Obtener certificado SSL
+sudo certbot --nginx -d tu-dominio.com -d www.tu-dominio.com
+
+# Verificar renovación automática
+sudo certbot renew --dry-run</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Verificación y Pruebas -->
+                        <section id="verificacion" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">5. Verificación y Pruebas</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Verificación</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Verificación del Sistema</h3>
+                                
+                                <div class="verification-checklist">
+                                    <div class="checklist-item">
+                                        <div class="check-icon">
+                                            <i class="fas fa-server"></i>
+                                        </div>
+                                        <div class="check-content">
+                                            <h4>Servicios del Sistema</h4>
+                                            <div class="check-commands">
+                                                <div class="code-block">
+                                                    <pre><code># Verificar servicios
+sudo systemctl status postgresql
+sudo systemctl status redis-server
+sudo systemctl status nginx
+sudo systemctl status antonella
+
+# Verificar puertos
+sudo netstat -tlnp | grep -E ':(80|443|3000|5432|6379)'</code></pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="checklist-item">
+                                        <div class="check-icon">
+                                            <i class="fas fa-database"></i>
+                                        </div>
+                                        <div class="check-content">
+                                            <h4>Base de Datos</h4>
+                                            <div class="check-commands">
+                                                <div class="code-block">
+                                                    <pre><code># Conectar a PostgreSQL
+psql -h localhost -U tu_usuario -d antonella
+
+# Verificar tablas
+\dt
+
+# Verificar conexión desde la aplicación
+npm run test:db</code></pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="checklist-item">
+                                        <div class="check-icon">
+                                            <i class="fas fa-globe"></i>
+                                        </div>
+                                        <div class="check-content">
+                                            <h4>Acceso Web</h4>
+                                            <div class="check-commands">
+                                                <div class="code-block">
+                                                    <pre><code># Verificar acceso local
+curl http://localhost:3000
+
+# Verificar acceso externo
+curl https://tu-dominio.com
+
+# Verificar SSL
+openssl s_client -connect tu-dominio.com:443</code></pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Pruebas de Funcionalidad</h3>
+                                <div class="functionality-tests">
+                                    <div class="test-card">
+                                        <h4>Prueba de Autenticación</h4>
+                                        <p>Verificar que el sistema de login funcione correctamente:</p>
+                                        <div class="test-steps">
+                                            <ol>
+                                                <li>Acceder a la URL de la aplicación</li>
+                                                <li>Intentar iniciar sesión con credenciales de prueba</li>
+                                                <li>Verificar redirección al dashboard</li>
+                                                <li>Verificar cierre de sesión</li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="test-card">
+                                        <h4>Prueba de Base de Datos</h4>
+                                        <p>Verificar operaciones CRUD básicas:</p>
+                                        <div class="test-steps">
+                                            <ol>
+                                                <li>Crear un producto de prueba</li>
+                                                <li>Editar el producto creado</li>
+                                                <li>Verificar que los cambios se guarden</li>
+                                                <li>Eliminar el producto de prueba</li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="test-card">
+                                        <h4>Prueba de Rendimiento</h4>
+                                        <p>Verificar que el sistema responda adecuadamente:</p>
+                                        <div class="test-steps">
+                                            <ol>
+                                                <li>Medir tiempo de carga de páginas</li>
+                                                <li>Verificar respuesta bajo carga</li>
+                                                <li>Comprobar funcionamiento del cache</li>
+                                                <li>Verificar logs de errores</li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Optimización del Sistema -->
+                        <section id="optimizacion" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">6. Optimización del Sistema</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>Rendimiento</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Optimizaciones de Rendimiento</h3>
+                                
+                                <div class="optimization-sections">
+                                    <div class="optimization-card">
+                                        <h4><i class="fas fa-database"></i> Optimización de Base de Datos</h4>
+                                        <div class="optimization-content">
+                                            <div class="code-block">
+                                                <pre><code># Configurar PostgreSQL para mejor rendimiento
+# Editar postgresql.conf
+sudo nano /etc/postgresql/14/main/postgresql.conf
+
+# Configuraciones recomendadas:
+shared_buffers = 256MB
+effective_cache_size = 1GB
+work_mem = 4MB
+maintenance_work_mem = 64MB
+checkpoint_completion_target = 0.9
+wal_buffers = 16MB
+default_statistics_target = 100
+
+# Reiniciar PostgreSQL
+sudo systemctl restart postgresql</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="optimization-card">
+                                        <h4><i class="fas fa-server"></i> Optimización de Node.js</h4>
+                                        <div class="optimization-content">
+                                            <div class="code-block">
+                                                <pre><code># Configurar PM2 para gestión de procesos
+npm install -g pm2
+
+# Iniciar aplicación con PM2
+pm2 start app.js --name "antonella"
+
+# Configurar PM2 para inicio automático
+pm2 startup
+pm2 save
+
+# Configurar variables de entorno para Node.js
+export NODE_ENV=production
+export NODE_OPTIONS="--max-old-space-size=2048"</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="optimization-card">
+                                        <h4><i class="fas fa-cogs"></i> Optimización de Nginx</h4>
+                                        <div class="optimization-content">
+                                            <div class="code-block">
+                                                <pre><code># Configurar worker processes
+worker_processes auto;
+worker_connections 1024;
+
+# Configurar gzip
+gzip on;
+gzip_vary on;
+gzip_min_length 1024;
+gzip_types text/plain text/css text/xml text/javascript application/javascript application/xml+rss application/json;
+
+# Configurar cache
+location ~* \.(jpg|jpeg|png|gif|ico|css|js)$ {
+    expires 1y;
+    add_header Cache-Control "public, immutable";
+}</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Monitoreo de Rendimiento</h3>
+                                <div class="monitoring-tools">
+                                    <div class="tool-card">
+                                        <h4>htop</h4>
+                                        <p>Monitor de procesos en tiempo real</p>
+                                        <div class="code-block">
+                                            <pre><code># Instalar htop
+sudo apt install htop
+
+# Ejecutar
+htop</code></pre>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="tool-card">
+                                        <h4>iotop</h4>
+                                        <p>Monitor de actividad de disco</p>
+                                        <div class="code-block">
+                                            <pre><code># Instalar iotop
+sudo apt install iotop
+
+# Ejecutar
+sudo iotop</code></pre>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="tool-card">
+                                        <h4>nethogs</h4>
+                                        <p>Monitor de uso de red</p>
+                                        <div class="code-block">
+                                            <pre><code># Instalar nethogs
+sudo apt install nethogs
+
+# Ejecutar
+sudo nethogs</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Soporte Post-Instalación -->
+                        <section id="soporte" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">7. Soporte Post-Instalación</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-headset"></i>
+                                    <span>Soporte</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Recursos de Soporte</h3>
+                                
+                                <div class="support-resources">
+                                    <div class="resource-card">
+                                        <div class="resource-icon">
+                                            <i class="fas fa-book"></i>
+                                        </div>
+                                        <h4>Documentación</h4>
+                                        <ul>
+                                            <li><a href="manual-usuario.html">Manual de Usuario</a></li>
+                                            <li><a href="manual-tecnico.html">Manual Técnico</a></li>
+                                            <li><a href="#">Guías de Video</a></li>
+                                            <li><a href="#">FAQ</a></li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="resource-card">
+                                        <div class="resource-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <h4>Comunidad</h4>
+                                        <ul>
+                                            <li><a href="#">Foro de Usuarios</a></li>
+                                            <li><a href="#">Grupo de Facebook</a></li>
+                                            <li><a href="#">Canal de Discord</a></li>
+                                            <li><a href="#">Blog Técnico</a></li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="resource-card">
+                                        <div class="resource-icon">
+                                            <i class="fas fa-phone"></i>
+                                        </div>
+                                        <h4>Soporte Directo</h4>
+                                        <ul>
+                                            <li><strong>Teléfono:</strong> +1 (555) 123-4567</li>
+                                            <li><strong>Email:</strong> soporte@antonella.com</li>
+                                            <li><strong>Chat:</strong> Disponible 24/7</li>
+                                            <li><strong>WhatsApp:</strong> +1 (555) 987-6543</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <h3>Mantenimiento Regular</h3>
+                                <div class="maintenance-schedule">
+                                    <div class="schedule-item">
+                                        <h4><i class="fas fa-calendar-day"></i> Diario</h4>
+                                        <ul>
+                                            <li>Verificar logs de errores</li>
+                                            <li>Monitorear uso de recursos</li>
+                                            <li>Verificar backups automáticos</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="schedule-item">
+                                        <h4><i class="fas fa-calendar-week"></i> Semanal</h4>
+                                        <ul>
+                                            <li>Actualizar dependencias de seguridad</li>
+                                            <li>Revisar métricas de rendimiento</li>
+                                            <li>Limpieza de logs antiguos</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="schedule-item">
+                                        <h4><i class="fas fa-calendar-alt"></i> Mensual</h4>
+                                        <ul>
+                                            <li>Análisis completo de seguridad</li>
+                                            <li>Optimización de base de datos</li>
+                                            <li>Revisión de certificados SSL</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="contact-support">
+                                    <h3>¿Necesitas Ayuda?</h3>
+                                    <p>Nuestro equipo de soporte está disponible 24/7 para ayudarte con cualquier problema o consulta.</p>
+                                    <div class="support-actions">
+                                        <a href="#" class="btn btn-primary">
+                                            <i class="fas fa-headset"></i>
+                                            Contactar Soporte
+                                        </a>
+                                        <a href="#" class="btn btn-outline">
+                                            <i class="fas fa-ticket-alt"></i>
+                                            Crear Ticket
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <i class="fas fa-bread-slice"></i>
+                            <span>Antonella</span>
+                        </div>
+                        <p>Sistema de gestión artesanal para panaderías modernas</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-links">
+                        <h4>Enlaces Rápidos</h4>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="manual-usuario.html">Manual de Usuario</a></li>
+                            <li><a href="manual-tecnico.html">Manual Técnico</a></li>
+                            <li><a href="manual-instalacion.html">Manual de Instalación</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-contact">
+                        <h4>Soporte Técnico</h4>
+                        <p><i class="fas fa-envelope"></i> soporte@antonella.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="footer-text">
+                            <i class="fas fa-heart"></i>
+                            Panadería Antonella - Sistema de Gestión Artesanal
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p>&copy; 2024 Antonella. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

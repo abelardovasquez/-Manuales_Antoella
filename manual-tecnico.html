@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Técnico - Panadería Antonella</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="download-manager.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <div class="brand-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <span class="brand-text">Antonella</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="manual-usuario.html" class="nav-link">Usuario</a>
+                    <a href="manual-tecnico.html" class="nav-link active">Técnico</a>
+                    <a href="manual-instalacion.html" class="nav-link">Instalación</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="manual-hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+            <div class="hero-glow"></div>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <div class="manual-hero-badge" data-aos="fade-down" data-aos-delay="200">
+                        <i class="fas fa-cogs"></i>
+                        <span>Manual Técnico</span>
+                    </div>
+                    <h1 class="manual-hero-title" data-aos="fade-up" data-aos-delay="400">
+                        Documentación Técnica Avanzada
+                    </h1>
+                    <p class="manual-hero-subtitle" data-aos="fade-up" data-aos-delay="600">
+                        Especificaciones técnicas, arquitectura del sistema y soluciones avanzadas para administradores y técnicos
+                    </p>
+                    <div class="manual-hero-stats" data-aos="fade-up" data-aos-delay="800">
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Especificaciones</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">API Documentada</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Soporte Técnico</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <section class="toc-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="toc-sidebar" data-aos="fade-right">
+                        <h3 class="toc-title">Contenido Técnico</h3>
+                        <nav class="toc-nav">
+                            <ul class="toc-list">
+                                <li><a href="#arquitectura" class="toc-link active">1. Arquitectura del Sistema</a></li>
+                                <li><a href="#stack-tecnologico" class="toc-link">2. Stack Tecnológico</a></li>
+                                <li><a href="#estructura-proyecto" class="toc-link">3. Estructura del Proyecto</a></li>
+                                <li><a href="#modelos-datos" class="toc-link">4. Modelos de Datos</a></li>
+                                <li><a href="#servicios-providers" class="toc-link">5. Servicios y Providers</a></li>
+                                <li><a href="#sistema-diseno" class="toc-link">6. Sistema de Diseño</a></li>
+                                <li><a href="#animaciones" class="toc-link">7. Sistema de Animaciones</a></li>
+                                <li><a href="#seguridad" class="toc-link">8. Seguridad y Autenticación</a></li>
+                                <li><a href="#monitoreo" class="toc-link">9. Monitoreo y Logging</a></li>
+                                <li><a href="#testing" class="toc-link">10. Testing</a></li>
+                                <li><a href="#optimizacion" class="toc-link">11. Optimización</a></li>
+                                <li><a href="#configuracion" class="toc-link">12. Configuración</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="manual-content">
+                        <!-- Arquitectura del Sistema -->
+                        <section id="arquitectura" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">1. ARQUITECTURA DEL SISTEMA</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-sitemap"></i>
+                                    <span>Diagramas Detallados</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <p class="lead">Documentación técnica especializada para desarrolladores que incluye diagramas detallados de la estructura en capas del Sistema Antonella.</p>
+                                
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="info-content">
+                                        <h4>Arquitectura Moderna</h4>
+                                        <p>El sistema Antonella utiliza una arquitectura moderna basada en Flutter y Firebase, diseñada para garantizar escalabilidad, mantenibilidad y alta disponibilidad.</p>
+                                    </div>
+                                </div>
+
+                                <h3>Estructura en Capas</h3>
+                                <div class="architecture-diagram">
+                                    <div class="arch-layer">
+                                        <h4><i class="fas fa-mobile-alt"></i> Capa de Presentación (Flutter)</h4>
+                                        <div class="arch-components">
+                                            <div class="arch-component">UI Components (Widgets)</div>
+                                            <div class="arch-component">State Management (Providers)</div>
+                                            <div class="arch-component">Navigation (Routes)</div>
+                                            <div class="arch-component">Responsive Design</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="arch-layer">
+                                        <h4><i class="fas fa-cogs"></i> Capa de Servicios</h4>
+                                        <div class="arch-components">
+                                            <div class="arch-component">DatabaseService (Firestore)</div>
+                                            <div class="arch-component">WhatsAppService (API Integration)</div>
+                                            <div class="arch-component">AuthenticationService (Firebase Auth)</div>
+                                            <div class="arch-component">StorageService (Firebase Storage)</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="arch-layer">
+                                        <h4><i class="fas fa-database"></i> Capa de Datos (Firebase)</h4>
+                                        <div class="arch-components">
+                                            <div class="arch-component">Firestore Database</div>
+                                            <div class="arch-component">Firebase Authentication</div>
+                                            <div class="arch-component">Firebase Storage</div>
+                                            <div class="arch-component">Firebase Hosting</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Componentes Principales</h3>
+                                <div class="components-grid">
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-mobile-alt"></i>
+                                        </div>
+                                        <h4>Aplicación Flutter</h4>
+                                        <p>Desarrollada con Flutter 3.x, proporciona una experiencia de usuario nativa en múltiples plataformas con un solo código base.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">Flutter 3.x</span>
+                                            <span class="tech-tag">Dart 3.x</span>
+                                            <span class="tech-tag">Provider</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-fire"></i>
+                                        </div>
+                                        <h4>Firebase Backend</h4>
+                                        <p>Backend as a Service que proporciona autenticación, base de datos en tiempo real, almacenamiento y hosting.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">Firestore</span>
+                                            <span class="tech-tag">Firebase Auth</span>
+                                            <span class="tech-tag">Firebase Storage</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-comments"></i>
+                                        </div>
+                                        <h4>WhatsApp Integration</h4>
+                                        <p>Integración con WhatsApp Business API para notificaciones y comunicación con clientes.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">WhatsApp API</span>
+                                            <span class="tech-tag">HTTP Requests</span>
+                                            <span class="tech-tag">JSON</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tip-card">
+                                    <div class="tip-icon">
+                                        <i class="fas fa-info-circle"></i>
+                                    </div>
+                                    <div class="tip-content">
+                                        <h4>Arquitectura Escalable</h4>
+                                        <p>Esta arquitectura permite escalar horizontalmente y agregar nuevas funcionalidades sin afectar el sistema existente.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                                            <span class="tech-tag">Redux</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-database"></i>
+                                        </div>
+                                        <h4>Base de Datos</h4>
+                                        <p>PostgreSQL como base de datos principal con Redis para cache y sesiones, garantizando alto rendimiento.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">PostgreSQL</span>
+                                            <span class="tech-tag">Redis</span>
+                                            <span class="tech-tag">Sequelize</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Stack Tecnológico -->
+                        <section id="stack-tecnologico" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">2. STACK TECNOLÓGICO</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-layer-group"></i>
+                                    <span>Flutter & Firebase</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <p class="lead">Stack tecnológico completo con Flutter, Firebase, dependencias específicas con versiones y configuraciones optimizadas.</p>
+                                
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="info-content">
+                                        <h4>Stack Moderno y Escalable</h4>
+                                        <p>El sistema Antonella utiliza las últimas tecnologías para garantizar rendimiento, seguridad y facilidad de mantenimiento.</p>
+                                    </div>
+                                </div>
+
+                                <h3>Frontend - Flutter</h3>
+                                <div class="specs-container">
+                                    <div class="specs-section">
+                                        <h4><i class="fas fa-mobile-alt"></i> Framework Principal</h4>
+                                        <div class="specs-table">
+                                            <div class="spec-row">
+                                                <span class="spec-label">Flutter:</span>
+                                                <span class="spec-value">3.16.0 o superior</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Dart:</span>
+                                                <span class="spec-value">3.2.0 o superior</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">SDK:</span>
+                                                <span class="spec-value">Android 21+, iOS 12+</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Plataformas:</span>
+                                                <span class="spec-value">Android, iOS, Web</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="specs-section">
+                                        <h4><i class="fas fa-puzzle-piece"></i> Dependencias Principales</h4>
+                                        <div class="specs-table">
+                                            <div class="spec-row">
+                                                <span class="spec-label">provider:</span>
+                                                <span class="spec-value">^6.1.1 (State Management)</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">firebase_core:</span>
+                                                <span class="spec-value">^2.24.2 (Firebase Core)</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">cloud_firestore:</span>
+                                                <span class="spec-value">^4.13.6 (Database)</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">firebase_auth:</span>
+                                                <span class="spec-value">^4.15.3 (Authentication)</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">firebase_storage:</span>
+                                                <span class="spec-value">^11.5.6 (File Storage)</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">http:</span>
+                                                <span class="spec-value">^1.1.0 (HTTP Requests)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Backend - Firebase</h3>
+                                <div class="components-grid">
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-database"></i>
+                                        </div>
+                                        <h4>Firestore Database</h4>
+                                        <p>Base de datos NoSQL en tiempo real con reglas de seguridad avanzadas y sincronización automática.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">NoSQL</span>
+                                            <span class="tech-tag">Real-time</span>
+                                            <span class="tech-tag">Security Rules</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-user-shield"></i>
+                                        </div>
+                                        <h4>Firebase Authentication</h4>
+                                        <p>Sistema de autenticación robusto con múltiples proveedores y gestión de usuarios.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">Email/Password</span>
+                                            <span class="tech-tag">Google Sign-In</span>
+                                            <span class="tech-tag">Phone Auth</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="component-card">
+                                        <div class="component-icon">
+                                            <i class="fas fa-cloud"></i>
+                                        </div>
+                                        <h4>Firebase Storage</h4>
+                                        <p>Almacenamiento de archivos seguro con reglas de acceso y optimización automática.</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">File Storage</span>
+                                            <span class="tech-tag">Security Rules</span>
+                                            <span class="tech-tag">CDN</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Integraciones Externas</h3>
+                                <div class="features-grid">
+                                    <div class="feature-item">
+                                        <i class="fas fa-comments"></i>
+                                        <h4>WhatsApp Business API</h4>
+                                        <p>Integración completa para envío de notificaciones y comunicación con clientes</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        <h4>Analytics</h4>
+                                        <p>Firebase Analytics para seguimiento de métricas y comportamiento de usuarios</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-bug"></i>
+                                        <h4>Crashlytics</h4>
+                                        <p>Monitoreo de errores y crashes en tiempo real</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-bell"></i>
+                                        <h4>Cloud Messaging</h4>
+                                        <p>Notificaciones push para Android e iOS</p>
+                                    </div>
+                                </div>
+
+                                <div class="tip-card">
+                                    <div class="tip-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="tip-content">
+                                        <h4>Versiones Compatibles</h4>
+                                        <p>Todas las dependencias están probadas y son compatibles entre sí. Se recomienda mantener las versiones especificadas para evitar conflictos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                                            <li>Chrome 90+</li>
+                                            <li>Firefox 88+</li>
+                                            <li>Safari 14+</li>
+                                            <li>Edge 90+</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="client-spec">
+                                        <h4><i class="fas fa-mobile-alt"></i> Dispositivos Móviles</h4>
+                                        <ul>
+                                            <li>iOS 13+</li>
+                                            <li>Android 8+</li>
+                                            <li>Resolución mínima: 320px</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Estructura del Proyecto -->
+                        <section id="estructura-proyecto" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">3. ESTRUCTURA DEL PROYECTO</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-folder-tree"></i>
+                                    <span>Organización Completa</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <p class="lead">Organización completa de directorios y archivos del proyecto Flutter con Firebase, siguiendo las mejores prácticas de desarrollo.</p>
+                                
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-folder-open"></i>
+                                    </div>
+                                    <div class="info-content">
+                                        <h4>Estructura Modular</h4>
+                                        <p>El proyecto está organizado en módulos independientes que facilitan el mantenimiento y la escalabilidad del código.</p>
+                                    </div>
+                                </div>
+
+                                <h3>Estructura de Directorios</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>Estructura del Proyecto</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>antonella_app/
+├── android/                    # Configuración Android
+│   ├── app/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── kotlin/
+│   │   │   │   ├── res/
+│   │   │   │   └── AndroidManifest.xml
+│   │   │   └── debug/
+│   │   ├── build.gradle
+│   │   └── proguard-rules.pro
+│   ├── gradle/
+│   ├── build.gradle
+│   └── settings.gradle
+├── ios/                       # Configuración iOS
+│   ├── Runner/
+│   │   ├── Assets.xcassets/
+│   │   ├── Base.lproj/
+│   │   ├── Info.plist
+│   │   └── Runner.entitlements
+│   ├── Runner.xcodeproj/
+│   └── Runner.xcworkspace/
+├── lib/                       # Código fuente Dart
+│   ├── main.dart             # Punto de entrada
+│   ├── app.dart              # Configuración de la app
+│   ├── core/                 # Funcionalidades core
+│   │   ├── constants/
+│   │   │   ├── app_colors.dart
+│   │   │   ├── app_strings.dart
+│   │   │   └── app_constants.dart
+│   │   ├── utils/
+│   │   │   ├── validators.dart
+│   │   │   ├── helpers.dart
+│   │   │   └── extensions.dart
+│   │   └── services/
+│   │       ├── database_service.dart
+│   │       ├── auth_service.dart
+│   │       ├── storage_service.dart
+│   │       └── whatsapp_service.dart
+│   ├── models/               # Modelos de datos
+│   │   ├── user.dart
+│   │   ├── product.dart
+│   │   ├── order.dart
+│   │   ├── cart.dart
+│   │   └── chat_message.dart
+│   ├── providers/            # State management
+│   │   ├── auth_provider.dart
+│   │   ├── cart_provider.dart
+│   │   ├── product_provider.dart
+│   │   └── chat_provider.dart
+│   ├── screens/              # Pantallas de la app
+│   │   ├── auth/
+│   │   │   ├── login_screen.dart
+│   │   │   └── register_screen.dart
+│   │   ├── home/
+│   │   │   ├── home_screen.dart
+│   │   │   └── dashboard_screen.dart
+│   │   ├── products/
+│   │   │   ├── product_list_screen.dart
+│   │   │   ├── product_detail_screen.dart
+│   │   │   └── add_product_screen.dart
+│   │   ├── cart/
+│   │   │   ├── cart_screen.dart
+│   │   │   └── checkout_screen.dart
+│   │   └── chat/
+│   │       ├── chat_screen.dart
+│   │       └── chat_list_screen.dart
+│   ├── widgets/              # Widgets reutilizables
+│   │   ├── common/
+│   │   │   ├── custom_button.dart
+│   │   │   ├── custom_text_field.dart
+│   │   │   └── loading_widget.dart
+│   │   ├── product/
+│   │   │   ├── product_card.dart
+│   │   │   └── product_grid.dart
+│   │   └── chat/
+│   │       ├── message_bubble.dart
+│   │       └── chat_input.dart
+│   └── routes/               # Configuración de rutas
+│       ├── app_routes.dart
+│       └── route_generator.dart
+├── assets/                   # Recursos estáticos
+│   ├── images/
+│   │   ├── logo.png
+│   │   ├── products/
+│   │   └── icons/
+│   ├── fonts/
+│   │   └── custom_fonts.ttf
+│   └── data/
+│       └── initial_data.json
+├── test/                     # Tests
+│   ├── unit/
+│   ├── widget/
+│   └── integration/
+├── pubspec.yaml              # Dependencias
+├── pubspec.lock              # Versiones bloqueadas
+├── analysis_options.yaml     # Reglas de análisis
+├── .gitignore               # Archivos ignorados
+├── README.md                # Documentación
+└── firebase_options.dart    # Configuración Firebase</code></pre>
+                                </div>
+
+                                <h3>Archivos de Configuración</h3>
+                                <div class="specs-container">
+                                    <div class="specs-section">
+                                        <h4><i class="fas fa-cog"></i> pubspec.yaml</h4>
+                                        <div class="specs-table">
+                                            <div class="spec-row">
+                                                <span class="spec-label">Flutter SDK:</span>
+                                                <span class="spec-value">>=3.16.0 <4.0.0</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Dart SDK:</span>
+                                                <span class="spec-value">>=3.2.0 <4.0.0</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Dependencias:</span>
+                                                <span class="spec-value">25+ paquetes</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">Dev Dependencies:</span>
+                                                <span class="spec-value">10+ paquetes</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="specs-section">
+                                        <h4><i class="fas fa-fire"></i> Firebase</h4>
+                                        <div class="specs-table">
+                                            <div class="spec-row">
+                                                <span class="spec-label">google-services.json:</span>
+                                                <span class="spec-value">Android config</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">GoogleService-Info.plist:</span>
+                                                <span class="spec-value">iOS config</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">firebase_options.dart:</span>
+                                                <span class="spec-value">Flutter config</span>
+                                            </div>
+                                            <div class="spec-row">
+                                                <span class="spec-label">firestore.rules:</span>
+                                                <span class="spec-value">Security rules</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Patrones de Diseño</h3>
+                                <div class="features-grid">
+                                    <div class="feature-item">
+                                        <i class="fas fa-layer-group"></i>
+                                        <h4>Clean Architecture</h4>
+                                        <p>Separación clara entre presentación, lógica de negocio y datos</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-cogs"></i>
+                                        <h4>Provider Pattern</h4>
+                                        <p>State management con Provider para gestión de estado</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-puzzle-piece"></i>
+                                        <h4>Repository Pattern</h4>
+                                        <p>Abstracción de acceso a datos con servicios</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <h4>Dependency Injection</h4>
+                                        <p>Inyección de dependencias para testing y mantenibilidad</p>
+                                    </div>
+                                </div>
+
+                                <div class="tip-card">
+                                    <div class="tip-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="tip-content">
+                                        <h4>Organización Recomendada</h4>
+                                        <p>Mantén esta estructura de directorios para facilitar la navegación y el mantenimiento del código. Cada carpeta tiene una responsabilidad específica.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                                        <p>Obtener lista de productos</p>
+                                        <div class="endpoint-details">
+                                            <strong>Parámetros:</strong> page, limit, category
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="endpoint-card">
+                                        <div class="endpoint-header">
+                                            <span class="method post">POST</span>
+                                            <span class="endpoint-path">/api/products</span>
+                                        </div>
+                                        <p>Crear nuevo producto</p>
+                                        <div class="endpoint-details">
+                                            <strong>Body:</strong> name, price, category, stock
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="endpoint-card">
+                                        <div class="endpoint-header">
+                                            <span class="method put">PUT</span>
+                                            <span class="endpoint-path">/api/products/:id</span>
+                                        </div>
+                                        <p>Actualizar producto</p>
+                                        <div class="endpoint-details">
+                                            <strong>Body:</strong> name, price, category, stock
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="endpoint-card">
+                                        <div class="endpoint-header">
+                                            <span class="method delete">DELETE</span>
+                                            <span class="endpoint-path">/api/products/:id</span>
+                                        </div>
+                                        <p>Eliminar producto</p>
+                                        <div class="endpoint-details">
+                                            <strong>Headers:</strong> Authorization required
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Códigos de Respuesta</h3>
+                                <div class="response-codes">
+                                    <div class="response-code success">
+                                        <span class="code">200</span>
+                                        <span class="description">OK - Operación exitosa</span>
+                                    </div>
+                                    <div class="response-code created">
+                                        <span class="code">201</span>
+                                        <span class="description">Created - Recurso creado</span>
+                                    </div>
+                                    <div class="response-code error">
+                                        <span class="code">400</span>
+                                        <span class="description">Bad Request - Datos inválidos</span>
+                                    </div>
+                                    <div class="response-code unauthorized">
+                                        <span class="code">401</span>
+                                        <span class="description">Unauthorized - No autorizado</span>
+                                    </div>
+                                    <div class="response-code notfound">
+                                        <span class="code">404</span>
+                                        <span class="description">Not Found - Recurso no encontrado</span>
+                                    </div>
+                                    <div class="response-code server">
+                                        <span class="code">500</span>
+                                        <span class="description">Internal Server Error - Error del servidor</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Modelos de Datos -->
+                        <section id="modelos-datos" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">4. MODELOS DE DATOS</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-database"></i>
+                                    <span>Estructura Completa</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <p class="lead">Estructura completa de Firestore con reglas de seguridad, modelos de datos optimizados y relaciones entre colecciones.</p>
+                                
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="info-content">
+                                        <h4>Firestore NoSQL</h4>
+                                        <p>Base de datos NoSQL en tiempo real con reglas de seguridad avanzadas y sincronización automática entre dispositivos.</p>
+                                    </div>
+                                </div>
+
+                                <h3>Colecciones Principales</h3>
+                                <div class="database-schema">
+                                    <div class="table-schema">
+                                        <h4><i class="fas fa-users"></i> Colección: users</h4>
+                                        <div class="schema-fields">
+                                            <div class="field">
+                                                <span class="field-name">uid</span>
+                                                <span class="field-type">String (Document ID)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">name</span>
+                                                <span class="field-type">String (Required)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">email</span>
+                                                <span class="field-type">String (Required, Unique)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">phone</span>
+                                                <span class="field-type">String (Optional)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">role</span>
+                                                <span class="field-type">String (admin/user)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">createdAt</span>
+                                                <span class="field-type">Timestamp</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">lastLogin</span>
+                                                <span class="field-type">Timestamp</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="table-schema">
+                                        <h4><i class="fas fa-bread-slice"></i> Colección: products</h4>
+                                        <div class="schema-fields">
+                                            <div class="field">
+                                                <span class="field-name">id</span>
+                                                <span class="field-type">String (Document ID)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">name</span>
+                                                <span class="field-type">String (Required)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">description</span>
+                                                <span class="field-type">String</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">price</span>
+                                                <span class="field-type">Number (Required)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">stock</span>
+                                                <span class="field-type">Number (Default: 0)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">category</span>
+                                                <span class="field-type">String (Required)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">imageUrl</span>
+                                                <span class="field-type">String (Firebase Storage)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">isActive</span>
+                                                <span class="field-type">Boolean (Default: true)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">createdAt</span>
+                                                <span class="field-type">Timestamp</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="table-schema">
+                                        <h4><i class="fas fa-shopping-cart"></i> Colección: orders</h4>
+                                        <div class="schema-fields">
+                                            <div class="field">
+                                                <span class="field-name">id</span>
+                                                <span class="field-type">String (Document ID)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">userId</span>
+                                                <span class="field-type">String (Reference)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">items</span>
+                                                <span class="field-type">Array (Product IDs)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">total</span>
+                                                <span class="field-type">Number (Required)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">status</span>
+                                                <span class="field-type">String (pending/completed/cancelled)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">paymentMethod</span>
+                                                <span class="field-type">String (cash/card/transfer)</span>
+                                            </div>
+                                            <div class="field">
+                                                <span class="field-name">createdAt</span>
+                                                <span class="field-type">Timestamp</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Reglas de Seguridad Firestore</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>firestore.rules</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Usuarios pueden leer/editar solo sus propios datos
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Productos: lectura pública, escritura solo para admins
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if request.auth != null && 
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    
+    // Órdenes: usuarios pueden crear y leer sus propias órdenes
+    match /orders/{orderId} {
+      allow read, create: if request.auth != null && 
+        request.auth.uid == resource.data.userId;
+      allow update: if request.auth != null && 
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    
+    // Chat: usuarios pueden leer/escribir mensajes
+    match /chat/{messageId} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}</code></pre>
+                                </div>
+
+                                <h3>Modelos Dart</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>lib/models/user.dart</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>import 'package:cloud_firestore/cloud_firestore.dart';
+
+class User {
+  final String uid;
+  final String name;
+  final String email;
+  final String? phone;
+  final String role;
+  final DateTime createdAt;
+  final DateTime? lastLogin;
+
+  User({
+    required this.uid,
+    required this.name,
+    required this.email,
+    this.phone,
+    required this.role,
+    required this.createdAt,
+    this.lastLogin,
+  });
+
+  factory User.fromFirestore(DocumentSnapshot doc) {
+    Map<String, dynamic> data = doc.data() as Map<String, dynamic>;
+    return User(
+      uid: doc.id,
+      name: data['name'] ?? '',
+      email: data['email'] ?? '',
+      phone: data['phone'],
+      role: data['role'] ?? 'user',
+      createdAt: (data['createdAt'] as Timestamp).toDate(),
+      lastLogin: data['lastLogin'] != null 
+        ? (data['lastLogin'] as Timestamp).toDate() 
+        : null,
+    );
+  }
+
+  Map<String, dynamic> toMap() {
+    return {
+      'name': name,
+      'email': email,
+      'phone': phone,
+      'role': role,
+      'createdAt': Timestamp.fromDate(createdAt),
+      'lastLogin': lastLogin != null ? Timestamp.fromDate(lastLogin!) : null,
+    };
+  }
+}</code></pre>
+                                </div>
+
+                                <div class="tip-card">
+                                    <div class="tip-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="tip-content">
+                                        <h4>Optimización de Datos</h4>
+                                        <p>Utiliza índices compuestos para consultas frecuentes y mantén las reglas de seguridad actualizadas para proteger los datos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                                            <li>Usar EXPLAIN para analizar consultas</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Servicios y Providers -->
+                        <section id="servicios-providers" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">5. SERVICIOS Y PROVIDERS</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Código Completo</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <p class="lead">Código completo de DatabaseService, WhatsAppService, CartProvider, ChatProvider y otros servicios esenciales del sistema.</p>
+                                
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="info-content">
+                                        <h4>Arquitectura de Servicios</h4>
+                                        <p>Servicios modulares y reutilizables que manejan la lógica de negocio y la comunicación con APIs externas.</p>
+                                    </div>
+                                </div>
+
+                                <h3>DatabaseService</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>lib/core/services/database_service.dart</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>import 'package:cloud_firestore/cloud_firestore.dart';
+import '../models/user.dart';
+import '../models/product.dart';
+import '../models/order.dart';
+
+class DatabaseService {
+  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+
+  // Users
+  Future<void> createUser(User user) async {
+    await _firestore.collection('users').doc(user.uid).set(user.toMap());
+  }
+
+  Future<User?> getUser(String uid) async {
+    DocumentSnapshot doc = await _firestore.collection('users').doc(uid).get();
+    if (doc.exists) {
+      return User.fromFirestore(doc);
+    }
+    return null;
+  }
+
+  Future<void> updateUser(String uid, Map<String, dynamic> data) async {
+    await _firestore.collection('users').doc(uid).update(data);
+  }
+
+  // Products
+  Stream<List<Product>> getProducts() {
+    return _firestore
+        .collection('products')
+        .where('isActive', isEqualTo: true)
+        .orderBy('createdAt', descending: true)
+        .snapshots()
+        .map((snapshot) => snapshot.docs
+            .map((doc) => Product.fromFirestore(doc))
+            .toList());
+  }
+
+  Future<void> addProduct(Product product) async {
+    await _firestore.collection('products').add(product.toMap());
+  }
+
+  Future<void> updateProduct(String id, Map<String, dynamic> data) async {
+    await _firestore.collection('products').doc(id).update(data);
+  }
+
+  Future<void> deleteProduct(String id) async {
+    await _firestore.collection('products').doc(id).update({'isActive': false});
+  }
+
+  // Orders
+  Future<void> createOrder(Order order) async {
+    await _firestore.collection('orders').add(order.toMap());
+  }
+
+  Stream<List<Order>> getUserOrders(String userId) {
+    return _firestore
+        .collection('orders')
+        .where('userId', isEqualTo: userId)
+        .orderBy('createdAt', descending: true)
+        .snapshots()
+        .map((snapshot) => snapshot.docs
+            .map((doc) => Order.fromFirestore(doc))
+            .toList());
+  }
+
+  Future<void> updateOrderStatus(String orderId, String status) async {
+    await _firestore.collection('orders').doc(orderId).update({'status': status});
+  }
+}</code></pre>
+                                </div>
+
+                                <h3>WhatsAppService</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>lib/core/services/whatsapp_service.dart</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>import 'dart:convert';
+import 'package:http/http.dart' as http;
+
+class WhatsAppService {
+  static const String _baseUrl = 'https://graph.facebook.com/v17.0';
+  static const String _phoneNumberId = 'YOUR_PHONE_NUMBER_ID';
+  static const String _accessToken = 'YOUR_ACCESS_TOKEN';
+
+  static Future<bool> sendMessage({
+    required String to,
+    required String message,
+  }) async {
+    try {
+      final response = await http.post(
+        Uri.parse('$_baseUrl/$_phoneNumberId/messages'),
+        headers: {
+          'Authorization': 'Bearer $_accessToken',
+          'Content-Type': 'application/json',
+        },
+        body: jsonEncode({
+          'messaging_product': 'whatsapp',
+          'to': to,
+          'type': 'text',
+          'text': {'body': message},
+        }),
+      );
+
+      if (response.statusCode == 200) {
+        print('WhatsApp message sent successfully');
+        return true;
+      } else {
+        print('Failed to send WhatsApp message: ${response.body}');
+        return false;
+      }
+    } catch (e) {
+      print('Error sending WhatsApp message: $e');
+      return false;
+    }
+  }
+
+  static Future<bool> sendOrderNotification({
+    required String phone,
+    required String orderId,
+    required double total,
+  }) async {
+    final message = '''
+¡Hola! Tu pedido #$orderId ha sido confirmado.
+
+Total: \$${total.toStringAsFixed(2)}
+
+Gracias por elegir Panadería Antonella.
+Te notificaremos cuando tu pedido esté listo.
+''';
+
+    return await sendMessage(to: phone, message: message);
+  }
+
+  static Future<bool> sendOrderReadyNotification({
+    required String phone,
+    required String orderId,
+  }) async {
+    final message = '''
+¡Tu pedido #$orderId está listo!
+
+Puedes pasar a recogerlo en Panadería Antonella.
+
+¡Gracias por tu paciencia!
+''';
+
+    return await sendMessage(to: phone, message: message);
+  }
+}</code></pre>
+                                </div>
+
+                                <h3>CartProvider</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>lib/providers/cart_provider.dart</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>import 'package:flutter/foundation.dart';
+import '../models/product.dart';
+import '../models/cart_item.dart';
+
+class CartProvider with ChangeNotifier {
+  List<CartItem> _items = [];
+  double _total = 0.0;
+
+  List<CartItem> get items => _items;
+  double get total => _total;
+  int get itemCount => _items.length;
+
+  void addItem(Product product, {int quantity = 1}) {
+    final existingIndex = _items.indexWhere((item) => item.product.id == product.id);
+    
+    if (existingIndex >= 0) {
+      _items[existingIndex].quantity += quantity;
+    } else {
+      _items.add(CartItem(product: product, quantity: quantity));
+    }
+    
+    _calculateTotal();
+    notifyListeners();
+  }
+
+  void removeItem(String productId) {
+    _items.removeWhere((item) => item.product.id == productId);
+    _calculateTotal();
+    notifyListeners();
+  }
+
+  void updateQuantity(String productId, int quantity) {
+    final index = _items.indexWhere((item) => item.product.id == productId);
+    if (index >= 0) {
+      if (quantity <= 0) {
+        _items.removeAt(index);
+      } else {
+        _items[index].quantity = quantity;
+      }
+      _calculateTotal();
+      notifyListeners();
+    }
+  }
+
+  void clearCart() {
+    _items.clear();
+    _total = 0.0;
+    notifyListeners();
+  }
+
+  void _calculateTotal() {
+    _total = _items.fold(0.0, (sum, item) => sum + (item.product.price * item.quantity));
+  }
+
+  bool get isEmpty => _items.isEmpty;
+  bool get isNotEmpty => _items.isNotEmpty;
+}</code></pre>
+                                </div>
+
+                                <h3>ChatProvider</h3>
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>lib/providers/chat_provider.dart</span>
+                                        <button class="copy-btn" onclick="copyCode(this)">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                    <pre><code>import 'package:flutter/foundation.dart';
+import '../models/chat_message.dart';
+import '../core/services/database_service.dart';
+
+class ChatProvider with ChangeNotifier {
+  final DatabaseService _databaseService = DatabaseService();
+  List<ChatMessage> _messages = [];
+  bool _isLoading = false;
+
+  List<ChatMessage> get messages => _messages;
+  bool get isLoading => _isLoading;
+
+  Future<void> loadMessages() async {
+    _isLoading = true;
+    notifyListeners();
+
+    try {
+      // Cargar mensajes desde Firestore
+      // Implementar según la estructura de datos
+      _isLoading = false;
+      notifyListeners();
+    } catch (e) {
+      _isLoading = false;
+      notifyListeners();
+      print('Error loading messages: $e');
+    }
+  }
+
+  Future<void> sendMessage(String text, String userId) async {
+    final message = ChatMessage(
+      id: DateTime.now().millisecondsSinceEpoch.toString(),
+      text: text,
+      userId: userId,
+      timestamp: DateTime.now(),
+      isUser: true,
+    );
+
+    _messages.add(message);
+    notifyListeners();
+
+    try {
+      // Guardar mensaje en Firestore
+      // await _databaseService.saveMessage(message);
+
+      // Simular respuesta del bot
+      await Future.delayed(Duration(seconds: 2));
+      
+      final botResponse = ChatMessage(
+        id: DateTime.now().millisecondsSinceEpoch.toString(),
+        text: _generateBotResponse(text),
+        userId: 'bot',
+        timestamp: DateTime.now(),
+        isUser: false,
+      );
+
+      _messages.add(botResponse);
+      notifyListeners();
+    } catch (e) {
+      print('Error sending message: $e');
+    }
+  }
+
+  String _generateBotResponse(String userMessage) {
+    final message = userMessage.toLowerCase();
+    
+    if (message.contains('hola') || message.contains('buenos días')) {
+      return '¡Hola! Bienvenido a Panadería Antonella. ¿En qué puedo ayudarte?';
+    } else if (message.contains('producto') || message.contains('pan')) {
+      return 'Tenemos una gran variedad de productos frescos. ¿Te gustaría ver nuestro catálogo?';
+    } else if (message.contains('precio') || message.contains('costo')) {
+      return 'Los precios varían según el producto. ¿Qué te interesa específicamente?';
+    } else if (message.contains('horario') || message.contains('abierto')) {
+      return 'Estamos abiertos de lunes a domingo de 6:00 AM a 8:00 PM.';
+    } else {
+      return 'Gracias por tu mensaje. Un representante te contactará pronto.';
+    }
+  }
+
+  void clearMessages() {
+    _messages.clear();
+    notifyListeners();
+  }
+}</code></pre>
+                                </div>
+
+                                <div class="tip-card">
+                                    <div class="tip-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="tip-content">
+                                        <h4>Patrones de Diseño</h4>
+                                        <p>Utiliza el patrón Provider para state management y el patrón Repository para abstraer el acceso a datos. Esto facilita el testing y mantenimiento.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                                
+                                <div class="security-features">
+                                    <div class="security-card">
+                                        <div class="security-icon">
+                                            <i class="fas fa-key"></i>
+                                        </div>
+                                        <h4>Autenticación JWT</h4>
+                                        <p>Tokens JWT con expiración configurable y refresh tokens para mantener sesiones seguras.</p>
+                                        <div class="security-details">
+                                            <strong>Duración del token:</strong> 24 horas<br>
+                                            <strong>Refresh token:</strong> 7 días
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="security-card">
+                                        <div class="security-icon">
+                                            <i class="fas fa-lock"></i>
+                                        </div>
+                                        <h4>Encriptación de Contraseñas</h4>
+                                        <p>Contraseñas encriptadas usando bcrypt con salt rounds de 12 para máxima seguridad.</p>
+                                    </div>
+                                    
+                                    <div class="security-card">
+                                        <div class="security-icon">
+                                            <i class="fas fa-user-shield"></i>
+                                        </div>
+                                        <h4>Control de Acceso (RBAC)</h4>
+                                        <p>Sistema de roles y permisos para controlar el acceso a diferentes funcionalidades.</p>
+                                        <div class="security-details">
+                                            <strong>Roles:</strong> admin, manager, user<br>
+                                            <strong>Permisos:</strong> read, write, delete
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Configuración de Seguridad</h3>
+                                <div class="security-config">
+                                    <div class="config-item">
+                                        <h4>Headers de Seguridad</h4>
+                                        <div class="code-block">
+                                            <pre><code>// Configuración de headers de seguridad
+app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      defaultSrc: ["'self'"],
+      styleSrc: ["'self'", "'unsafe-inline'"],
+      scriptSrc: ["'self'"],
+      imgSrc: ["'self'", "data:", "https:"],
+    },
+  },
+}));</code></pre>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="config-item">
+                                        <h4>Rate Limiting</h4>
+                                        <div class="code-block">
+                                            <pre><code>// Configuración de rate limiting
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 minutos
+  max: 100, // máximo 100 requests por ventana
+  message: 'Demasiadas solicitudes desde esta IP'
+});</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Configuración Avanzada -->
+                        <section id="configuracion-avanzada" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">6. Configuración Avanzada</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Personalización</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Variables de Entorno</h3>
+                                
+                                <div class="env-config">
+                                    <div class="env-file">
+                                        <h4><i class="fas fa-file-code"></i> .env</h4>
+                                        <div class="code-block">
+                                            <pre><code># Configuración de la base de datos
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=antonella
+DB_USER=postgres
+DB_PASSWORD=your_password
+
+# Configuración de Redis
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# Configuración JWT
+JWT_SECRET=your_jwt_secret_key
+JWT_EXPIRES_IN=24h
+
+# Configuración del servidor
+PORT=3000
+NODE_ENV=production
+
+# Configuración de email
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@gmail.com
+SMTP_PASS=your_email_password</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Configuración de Nginx</h3>
+                                <div class="nginx-config">
+                                    <div class="code-block">
+                                        <pre><code>server {
+    listen 80;
+    server_name your-domain.com;
+    
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+    
+    # Configuración para archivos estáticos
+    location /static/ {
+        alias /path/to/your/static/files/;
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Monitoreo y Logs -->
+                        <section id="monitoreo" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">7. Monitoreo y Logs</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>Supervisión</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Sistema de Logs</h3>
+                                
+                                <div class="logging-system">
+                                    <div class="log-levels">
+                                        <h4>Niveles de Log</h4>
+                                        <div class="level-item error">
+                                            <span class="level">ERROR</span>
+                                            <span class="description">Errores críticos que requieren atención inmediata</span>
+                                        </div>
+                                        <div class="level-item warn">
+                                            <span class="level">WARN</span>
+                                            <span class="description">Advertencias que no son críticas pero requieren monitoreo</span>
+                                        </div>
+                                        <div class="level-item info">
+                                            <span class="level">INFO</span>
+                                            <span class="description">Información general sobre el funcionamiento del sistema</span>
+                                        </div>
+                                        <div class="level-item debug">
+                                            <span class="level">DEBUG</span>
+                                            <span class="description">Información detallada para desarrollo y debugging</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="log-config">
+                                        <h4>Configuración de Logs</h4>
+                                        <div class="code-block">
+                                            <pre><code>// Configuración de Winston para logs
+const winston = require('winston');
+
+const logger = winston.createLogger({
+  level: 'info',
+  format: winston.format.combine(
+    winston.format.timestamp(),
+    winston.format.json()
+  ),
+  transports: [
+    new winston.transports.File({ filename: 'error.log', level: 'error' }),
+    new winston.transports.File({ filename: 'combined.log' })
+  ]
+});</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Métricas de Rendimiento</h3>
+                                <div class="metrics-system">
+                                    <div class="metric-card">
+                                        <h4><i class="fas fa-tachometer-alt"></i> Métricas del Sistema</h4>
+                                        <ul>
+                                            <li>Uso de CPU y memoria</li>
+                                            <li>Tiempo de respuesta de la API</li>
+                                            <li>Número de conexiones activas</li>
+                                            <li>Errores por minuto</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="metric-card">
+                                        <h4><i class="fas fa-database"></i> Métricas de Base de Datos</h4>
+                                        <ul>
+                                            <li>Tiempo de consulta promedio</li>
+                                            <li>Número de conexiones activas</li>
+                                            <li>Consultas lentas</li>
+                                            <li>Uso de espacio en disco</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Troubleshooting -->
+                        <section id="troubleshooting" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">8. Troubleshooting</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-tools"></i>
+                                    <span>Solución de Problemas</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Problemas Comunes y Soluciones</h3>
+                                
+                                <div class="troubleshooting-guide">
+                                    <div class="problem-card">
+                                        <div class="problem-header">
+                                            <h4><i class="fas fa-exclamation-triangle"></i> Error de Conexión a Base de Datos</h4>
+                                            <span class="severity high">Alto</span>
+                                        </div>
+                                        <div class="problem-content">
+                                            <p><strong>Síntomas:</strong> La aplicación no puede conectarse a PostgreSQL</p>
+                                            <p><strong>Causas:</strong></p>
+                                            <ul>
+                                                <li>Servicio PostgreSQL no está ejecutándose</li>
+                                                <li>Credenciales incorrectas</li>
+                                                <li>Puerto bloqueado por firewall</li>
+                                            </ul>
+                                            <p><strong>Solución:</strong></p>
+                                            <div class="code-block">
+                                                <pre><code># Verificar estado del servicio
+sudo systemctl status postgresql
+
+# Reiniciar servicio si es necesario
+sudo systemctl restart postgresql
+
+# Verificar conexión
+psql -h localhost -U postgres -d antonella</code></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <div class="problem-header">
+                                            <h4><i class="fas fa-exclamation-triangle"></i> Alto Uso de Memoria</h4>
+                                            <span class="severity medium">Medio</span>
+                                        </div>
+                                        <div class="problem-content">
+                                            <p><strong>Síntomas:</strong> La aplicación consume mucha memoria RAM</p>
+                                            <p><strong>Causas:</strong></p>
+                                            <ul>
+                                                <li>Memory leaks en el código</li>
+                                                <li>Cache no configurado correctamente</li>
+                                                <li>Consultas N+1 en la base de datos</li>
+                                            </ul>
+                                            <p><strong>Solución:</strong></p>
+                                            <ul>
+                                                <li>Revisar logs de memoria</li>
+                                                <li>Optimizar consultas de base de datos</li>
+                                                <li>Configurar límites de memoria en Node.js</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <div class="problem-header">
+                                            <h4><i class="fas fa-exclamation-triangle"></i> Errores de Autenticación JWT</h4>
+                                            <span class="severity low">Bajo</span>
+                                        </div>
+                                        <div class="problem-content">
+                                            <p><strong>Síntomas:</strong> Usuarios no pueden iniciar sesión</p>
+                                            <p><strong>Causas:</strong></p>
+                                            <ul>
+                                                <li>JWT_SECRET incorrecto</li>
+                                                <li>Token expirado</li>
+                                                <li>Problemas de sincronización de tiempo</li>
+                                            </ul>
+                                            <p><strong>Solución:</strong></p>
+                                            <ul>
+                                                <li>Verificar variable JWT_SECRET</li>
+                                                <li>Revisar configuración de expiración</li>
+                                                <li>Sincronizar reloj del servidor</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Mantenimiento -->
+                        <section id="mantenimiento" class="manual-section" data-aos="fade-up">
+                            <div class="section-header">
+                                <h2 class="section-title">9. Mantenimiento</h2>
+                                <div class="section-badge">
+                                    <i class="fas fa-wrench"></i>
+                                    <span>Mantenimiento</span>
+                                </div>
+                            </div>
+                            <div class="content-body">
+                                <h3>Tareas de Mantenimiento Regular</h3>
+                                
+                                <div class="maintenance-tasks">
+                                    <div class="task-card">
+                                        <div class="task-header">
+                                            <h4><i class="fas fa-calendar-day"></i> Diario</h4>
+                                        </div>
+                                        <div class="task-content">
+                                            <ul>
+                                                <li>Revisar logs de errores</li>
+                                                <li>Verificar espacio en disco</li>
+                                                <li>Monitorear uso de recursos</li>
+                                                <li>Verificar backups automáticos</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="task-card">
+                                        <div class="task-header">
+                                            <h4><i class="fas fa-calendar-week"></i> Semanal</h4>
+                                        </div>
+                                        <div class="task-content">
+                                            <ul>
+                                                <li>Análisis de rendimiento</li>
+                                                <li>Limpieza de logs antiguos</li>
+                                                <li>Verificación de integridad de base de datos</li>
+                                                <li>Actualización de dependencias de seguridad</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="task-card">
+                                        <div class="task-header">
+                                            <h4><i class="fas fa-calendar-alt"></i> Mensual</h4>
+                                        </div>
+                                        <div class="task-content">
+                                            <ul>
+                                                <li>Revisión completa de seguridad</li>
+                                                <li>Optimización de base de datos</li>
+                                                <li>Análisis de métricas de uso</li>
+                                                <li>Planificación de actualizaciones</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3>Scripts de Mantenimiento</h3>
+                                <div class="maintenance-scripts">
+                                    <div class="script-card">
+                                        <h4>Backup de Base de Datos</h4>
+                                        <div class="code-block">
+                                            <pre><code>#!/bin/bash
+# Script de backup automático
+DATE=$(date +%Y%m%d_%H%M%S)
+BACKUP_DIR="/backups"
+DB_NAME="antonella"
+
+pg_dump -h localhost -U postgres $DB_NAME > $BACKUP_DIR/backup_$DATE.sql
+
+# Mantener solo los últimos 7 backups
+find $BACKUP_DIR -name "backup_*.sql" -mtime +7 -delete</code></pre>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="script-card">
+                                        <h4>Limpieza de Logs</h4>
+                                        <div class="code-block">
+                                            <pre><code>#!/bin/bash
+# Script de limpieza de logs
+LOG_DIR="/var/log/antonella"
+
+# Eliminar logs de más de 30 días
+find $LOG_DIR -name "*.log" -mtime +30 -delete
+
+# Comprimir logs de más de 7 días
+find $LOG_DIR -name "*.log" -mtime +7 -exec gzip {} \;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <i class="fas fa-bread-slice"></i>
+                            <span>Antonella</span>
+                        </div>
+                        <p>Sistema de gestión artesanal para panaderías modernas</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-links">
+                        <h4>Enlaces Rápidos</h4>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="manual-usuario.html">Manual de Usuario</a></li>
+                            <li><a href="manual-tecnico.html">Manual Técnico</a></li>
+                            <li><a href="manual-instalacion.html">Manual de Instalación</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-contact">
+                        <h4>Contacto Técnico</h4>
+                        <p><i class="fas fa-envelope"></i> soporte@antonella.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="footer-text">
+                            <i class="fas fa-heart"></i>
+                            Panadería Antonella - Sistema de Gestión Artesanal
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p>&copy; 2024 Antonella. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuales Panadería Antonella - Sistema de Gestión Artesanal</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="download-manager.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <i class="fas fa-bread-slice"></i>
+                <span>Antonella</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="brand-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <span class="brand-text">Antonella</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#manuals" class="nav-link">Manuales</a>
+                    <a href="#about" class="nav-link">Acerca de</a>
+                    <a href="#contact" class="nav-link">Contacto</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+            <div class="hero-glow"></div>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+                        <i class="fas fa-star"></i>
+                        <span>Sistema de Gestión Artesanal</span>
+                    </div>
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+                        <span class="title-main">Manuales</span>
+                        <span class="title-sub">Panadería Antonella</span>
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="600">
+                        Documentación completa y profesional para el sistema de gestión más elegante de la industria panadera
+                    </p>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Manuales</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Completo</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Soporte</div>
+                        </div>
+                    </div>
+                    <div class="hero-decoration" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="decoration-line"></div>
+                        <i class="fas fa-gem"></i>
+                        <div class="decoration-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manuals Section -->
+    <section class="manuals-section" id="manuals">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Documentación Profesional</h2>
+                <p class="section-subtitle">Accede a nuestra colección completa de manuales diseñados para optimizar tu experiencia</p>
+                <div class="section-decoration">
+                    <div class="decoration-line"></div>
+                    <i class="fas fa-book-open"></i>
+                    <div class="decoration-line"></div>
+                </div>
+            </div>
+
+            <!-- Manual 1: Usuario -->
+            <div class="manual-card manual-card-1" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-glow"></div>
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="manual-image">
+                            <div class="image-container">
+                                <img src="images/ceresa.png" alt="Manual de Usuario" class="manual-img">
+                                <div class="image-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-user-circle"></i>
+                                        <span>Manual de Usuario</span>
+                                    </div>
+                                </div>
+                                <div class="image-badge">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Completo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="manual-content">
+                            <div class="manual-badge">
+                                <i class="fas fa-book-open"></i>
+                                <span>Manual de Usuario</span>
+                            </div>
+                            <h2 class="manual-title">Guía Completa del Usuario</h2>
+                            <p class="manual-description">
+                                Descubre todas las funcionalidades del sistema Antonella con nuestra guía paso a paso. Desde operaciones básicas hasta características avanzadas, este manual te convertirá en un experto en gestión panadera.
+                            </p>
+                            <div class="manual-features">
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Funciones Básicas y Avanzadas</span>
+                                        <span class="feature-desc">Todo lo que necesitas saber</span>
+                                    </div>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Guías Paso a Paso</span>
+                                        <span class="feature-desc">Instrucciones detalladas</span>
+                                    </div>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Ejemplos Prácticos</span>
+                                        <span class="feature-desc">Casos de uso reales</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="manual-actions">
+                                <a href="manual-usuario.html" class="btn btn-primary">
+                                    <i class="fas fa-eye me-2"></i>
+                                    VER MANUAL
+                                    <div class="btn-glow"></div>
+                                </a>
+                                <button class="btn btn-outline download-btn" data-download="manual-usuario">
+                                    <i class="fas fa-download me-2"></i>
+                                    DESCARGAR PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manual 2: Técnico -->
+            <div class="manual-card manual-card-2" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-glow"></div>
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-2">
+                        <div class="manual-image">
+                            <div class="image-container">
+                                <img src="images/chocolate.png" alt="Manual Técnico" class="manual-img">
+                                <div class="image-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-cogs"></i>
+                                        <span>Manual Técnico</span>
+                                    </div>
+                                </div>
+                                <div class="image-badge">
+                                    <i class="fas fa-code"></i>
+                                    <span>Técnico</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="manual-content">
+                            <div class="manual-badge">
+                                <i class="fas fa-tools"></i>
+                                <span>Manual Técnico</span>
+                            </div>
+                            <h2 class="manual-title">Documentación Técnica Avanzada</h2>
+                            <p class="manual-description">
+                                Documentación técnica completa con especificaciones detalladas del sistema, configuración avanzada, arquitectura de la aplicación y soluciones expertas a problemas complejos.
+                            </p>
+                            <div class="manual-features">
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Especificaciones Técnicas</span>
+                                        <span class="feature-desc">Detalles de implementación</span>
+                                    </div>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Configuración Avanzada</span>
+                                        <span class="feature-desc">Opciones expertas</span>
+                                    </div>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Solución de Problemas</span>
+                                        <span class="feature-desc">Troubleshooting completo</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="manual-actions">
+                                <a href="manual-tecnico.html" class="btn btn-primary">
+                                    <i class="fas fa-eye me-2"></i>
+                                    VER MANUAL
+                                    <div class="btn-glow"></div>
+                                </a>
+                                <button class="btn btn-outline download-btn" data-download="manual-tecnico">
+                                    <i class="fas fa-download me-2"></i>
+                                    DESCARGAR PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manual 3: Instalación -->
+            <div class="manual-card manual-card-3" data-aos="fade-up" data-aos-delay="600">
+                <div class="card-glow"></div>
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="manual-image">
+                            <div class="image-container">
+                                <img src="images/Dona.png" alt="Manual de Instalación" class="manual-img">
+                                <div class="image-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-download"></i>
+                                        <span>Manual de Instalación</span>
+                                    </div>
+                                </div>
+                                <div class="image-badge">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Rápido</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="manual-content">
+                            <div class="manual-badge">
+                                <i class="fas fa-rocket"></i>
+                                <span>Manual de Instalación</span>
+                            </div>
+                            <h2 class="manual-title">Guía de Instalación Rápida</h2>
+                            <p class="manual-description">
+                                Instrucciones detalladas y optimizadas para instalar y configurar el sistema Antonella en minutos. Incluye requisitos del sistema, proceso de descarga automatizado e instalación guiada.
+                            </p>
+                            <div class="manual-features">
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Requisitos del Sistema</span>
+                                        <span class="feature-desc">Verificación automática</span>
+                                    </div>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Instalación Paso a Paso</span>
+                                        <span class="feature-desc">Proceso simplificado</span>
+                                    </div>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <span class="feature-title">Configuración Inicial</span>
+                                        <span class="feature-desc">Setup automático</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="manual-actions">
+                                <a href="manual-instalacion.html" class="btn btn-primary">
+                                    <i class="fas fa-eye me-2"></i>
+                                    VER MANUAL
+                                    <div class="btn-glow"></div>
+                                </a>
+                                <button class="btn btn-outline download-btn" data-download="manual-instalacion">
+                                    <i class="fas fa-download me-2"></i>
+                                    DESCARGAR PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Seguridad Garantizada</h3>
+                        <p>Sistema de seguridad avanzado que protege todos tus datos y operaciones comerciales.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Soporte 24/7</h3>
+                        <p>Equipo de soporte técnico disponible en todo momento para resolver cualquier consulta.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Actualizaciones Regulares</h3>
+                        <p>Mejoras continuas y nuevas funcionalidades para mantener tu negocio al día.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <i class="fas fa-bread-slice"></i>
+                            <span>Antonella</span>
+                        </div>
+                        <p>Sistema de gestión artesanal para panaderías modernas</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-links">
+                        <h4>Enlaces Rápidos</h4>
+                        <ul>
+                            <li><a href="#manuals">Manuales</a></li>
+                            <li><a href="#about">Acerca de</a></li>
+                            <li><a href="#contact">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-contact">
+                        <h4>Contacto</h4>
+                        <p><i class="fas fa-envelope"></i> info@antonella.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="footer-text">
+                            <i class="fas fa-heart"></i>
+                            Panadería Antonella - Sistema de Gestión Artesanal
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p>&copy; 2024 Antonella. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
